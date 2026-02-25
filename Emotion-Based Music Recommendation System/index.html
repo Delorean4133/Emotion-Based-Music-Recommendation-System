@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emozione la Musica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Emozione la Musica</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#recommend">Recommend</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Music based on your emotions</p>
+</section>
+
+<section id="recommend">
+    <h2>Recommend Music</h2>
+    <p>Click below to start emotion detection</p>
+
+    <button onclick="startCamera()">Start Facial Recognition</button>
+
+    <br><br>
+    <video id="video" width="400" height="300" autoplay style="display:none;"></video>
+</section>
+
+<footer>
+    <p>© Emozione la Musica</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
